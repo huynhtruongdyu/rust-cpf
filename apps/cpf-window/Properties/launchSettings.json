@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "cpf-window (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "cpf-window (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
